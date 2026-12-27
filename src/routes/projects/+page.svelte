@@ -42,7 +42,7 @@
       title: "ChooseTwo",
       description: "A free game played on a board of dots, lines, and squares. Capture the most squares to win!",
       url: "https://playchoosetwo.com",
-      tech: "SvelteKit, Rust (WASM), Cloudflare Durable Objects",
+      tech: "SvelteKit, Rust (WASM), Cloudflare Durable Objects, Supabase",
       image: chooseTwoImg,
     },
     {

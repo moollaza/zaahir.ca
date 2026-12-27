@@ -10,6 +10,7 @@
   import personalWebsiteImg from "$lib/assets/images/projects/personal-website.png?enhanced";
   import autobillImg from "$lib/assets/images/projects/autobill.png?enhanced";
   import nazarImg from "$lib/assets/images/projects/nazar.png?enhanced";
+  import chooseTwoImg from "$lib/assets/images/projects/choose-two.png?enhanced";
 
   function countProjectClick(projectTitle: string, linkType: "demo" | "github") {
     if (typeof window !== "undefined" && window.fathom) {
@@ -86,6 +87,14 @@
       github: "https://github.com/moollaza/nazar",
       tech: "Swift, SwiftUI, macOS",
       image: nazarImg,
+    },
+    {
+      id: 8,
+      title: "ChooseTwo",
+      description: "A free game played on a board of dots, lines, and squares. Capture the most squares to win!",
+      url: "https://playchoosetwo.com",
+      tech: "SvelteKit, Supabase, Cloudflare",
+      image: chooseTwoImg,
     },
   ];
 

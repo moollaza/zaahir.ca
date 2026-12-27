@@ -40,7 +40,7 @@
   url="https://zaahir.ca/contact"
 />
 
-<div class="flex min-h-[calc(100vh-4rem)] items-center justify-center px-6 py-20">
+<div class="flex min-h-[calc(100dvh-4rem)] items-center justify-center px-6 py-20">
   <div class="mx-auto max-w-2xl text-center">
     <div class="transition-all duration-600 {mounted ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}">
       <h2 class="group mb-8 cursor-default text-4xl font-bold md:text-5xl">

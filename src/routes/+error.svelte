@@ -9,7 +9,7 @@
   url={`https://zaahir.ca${$page.url.pathname}`}
 />
 
-<div class="flex min-h-[calc(100vh-4rem)] flex-col items-center justify-center px-6 text-center">
+<div class="flex min-h-[calc(100dvh-4rem)] flex-col items-center justify-center px-6 text-center">
   <p class="text-6xl font-bold md:text-8xl">{$page.status}</p>
   <p class="mt-6 text-xl text-muted-foreground md:text-2xl">
     {$page.error?.message ?? "Page not found"}

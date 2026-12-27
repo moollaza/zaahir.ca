@@ -34,7 +34,7 @@
       title: "AutoBill",
       description: "Free vehicle bill of sale generator for Canadians. Private by design, no account required.",
       url: "https://autobill.ca",
-      tech: "React, Tailwind",
+      tech: "React, TypeScript, Tailwind, Cloudflare Workers",
       image: autobillImg,
     },
     {
@@ -42,7 +42,7 @@
       title: "ChooseTwo",
       description: "A free game played on a board of dots, lines, and squares. Capture the most squares to win!",
       url: "https://playchoosetwo.com",
-      tech: "SvelteKit, Supabase, Cloudflare",
+      tech: "SvelteKit, Rust (WASM), Cloudflare Durable Objects",
       image: chooseTwoImg,
     },
     {
@@ -50,7 +50,7 @@
       title: "How Many Rakats",
       description: "A simple reference guide for the five daily prayers in Islam.",
       url: "https://howmanyrakats.com",
-      tech: "SvelteKit, Tailwind",
+      tech: "SvelteKit, Svelte 5, Tailwind, Cloudflare Workers",
       image: howManyRakatsImg,
     },
     {
@@ -68,7 +68,7 @@
       description: "The website you are on right now, my little corner of the internet.",
       url: "https://zaahir.ca",
       github: "https://github.com/moollaza/zaahir.ca",
-      tech: "SvelteKit, Tailwind",
+      tech: "SvelteKit, Svelte 5, Tailwind, Cloudflare Workers",
       image: personalWebsiteImg,
     },
     {
@@ -76,7 +76,7 @@
       title: "Quick Budget",
       description: "Quick and easy budgeting tool that helps keep your spending in check.",
       url: "https://quickbudget.xyz",
-      tech: "Svelte, Sapper, Tailwind, Immer",
+      tech: "SvelteKit, Svelte 5, Tailwind, Cloudflare Workers",
       image: quickBudgetImg,
     },
     {
@@ -85,7 +85,7 @@
       description: "Quickly clean up your GitHub by archiving or deleting multiple repositories instantly.",
       url: "https://reporemover.xyz",
       github: "https://github.com/moollaza/repo-remover",
-      tech: "Vue.js, Buefy, GitHub API",
+      tech: "React, TypeScript, Tailwind, GitHub API",
       image: repoRemoverImg,
     },
     {
@@ -93,7 +93,7 @@
       title: "Uncovr",
       description: "A simple game. Can you guess the hidden word?",
       url: "https://playuncovr.com/",
-      tech: "Svelte, Sapper, Tailwind",
+      tech: "SvelteKit, Svelte 5, Tailwind, Cloudflare Workers",
       image: uncovrImg,
     },
   ];

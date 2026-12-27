@@ -138,7 +138,7 @@
               <enhanced:img
                 src={project.image}
                 alt={project.title}
-                class="aspect-video w-full object-cover object-top"
+                class="aspect-video w-full border-b border-border object-cover object-top"
               />
             </a>
             <div class="p-6">

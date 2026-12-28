@@ -15,7 +15,7 @@
   url="https://zaahir.ca"
 />
 
-<div class="relative flex min-h-[calc(100vh-4rem)] items-center justify-center overflow-hidden px-6">
+<div class="relative flex min-h-[calc(100dvh-4rem)] items-center justify-center overflow-hidden px-6">
   <div class="text-center">
     <h1
       class="group relative mb-6 cursor-default text-6xl font-bold tracking-tight transition-all duration-800 md:text-8xl lg:text-9xl {mounted
@@ -29,7 +29,9 @@
         ? 'translate-y-0 opacity-100'
         : 'translate-y-8 opacity-0'}"
     >
-      Software engineer and maker of things&nbsp;🛠️
+      Software engineer and maker of <a href="/projects" class="text-accent hover:text-accent-dark hover:underline"
+        >things</a
+      >&nbsp;🛠️
     </p>
 
     <div

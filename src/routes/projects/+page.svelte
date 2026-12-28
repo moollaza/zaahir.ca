@@ -9,7 +9,8 @@
   import uncovrImg from "$lib/assets/images/projects/uncovr.png?enhanced";
   import personalWebsiteImg from "$lib/assets/images/projects/personal-website.png?enhanced";
   import autobillImg from "$lib/assets/images/projects/autobill.png?enhanced";
-  import statusMonitorImg from "$lib/assets/images/projects/status-monitor.png?enhanced";
+  import nazarImg from "$lib/assets/images/projects/nazar.png?enhanced";
+  import chooseTwoImg from "$lib/assets/images/projects/choose-two.png?enhanced";
 
   function countProjectClick(projectTitle: string, linkType: "demo" | "github") {
     if (typeof window !== "undefined" && window.fathom) {
@@ -30,62 +31,70 @@
   const projects: Project[] = [
     {
       id: 1,
-      title: "Repo Remover",
-      description: "Quickly clean up your GitHub by archiving or deleting multiple repositories instantly.",
-      url: "https://reporemover.xyz",
-      github: "https://github.com/moollaza/repo-remover",
-      tech: "Vue.js, Buefy, GitHub API",
-      image: repoRemoverImg,
+      title: "AutoBill",
+      description: "Free vehicle bill of sale generator for Canadians. Private by design, no account required.",
+      url: "https://autobill.ca",
+      tech: "React, TypeScript, Tailwind",
+      image: autobillImg,
     },
     {
       id: 2,
-      title: "Quick Budget",
-      description: "Quick and easy budgeting tool that helps keep your spending in check.",
-      url: "https://quickbudget.xyz",
-      tech: "Svelte, Sapper, Tailwind, Immer",
-      image: quickBudgetImg,
+      title: "ChooseTwo",
+      description: "A free game played on a board of dots, lines, and squares. Capture the most squares to win!",
+      url: "https://playchoosetwo.com",
+      tech: "SvelteKit, TypeScript, Rust (WASM), Supabase",
+      image: chooseTwoImg,
     },
     {
       id: 3,
       title: "How Many Rakats",
       description: "A simple reference guide for the five daily prayers in Islam.",
       url: "https://howmanyrakats.com",
-      tech: "SvelteKit, Tailwind",
+      tech: "SvelteKit, TypeScript, Tailwind",
       image: howManyRakatsImg,
     },
     {
       id: 4,
+      title: "Nazar",
+      description: "A macOS menu bar app that notifies you about outages and service updates for 1,800+ services.",
+      url: "https://usenazar.com",
+      github: "https://github.com/moollaza/nazar",
+      tech: "Swift, SwiftUI, macOS",
+      image: nazarImg,
+    },
+    {
+      id: 5,
       title: "Personal Website",
       description: "The website you are on right now, my little corner of the internet.",
       url: "https://zaahir.ca",
       github: "https://github.com/moollaza/zaahir.ca",
-      tech: "SvelteKit, Tailwind",
+      tech: "SvelteKit, TypeScript, Tailwind",
       image: personalWebsiteImg,
     },
     {
-      id: 5,
-      title: "Uncovr",
-      description: "A simple game. Can you guess the hidden word?",
-      url: "https://playuncovr.com/",
-      tech: "Svelte, Sapper, Tailwind",
-      image: uncovrImg,
-    },
-    {
       id: 6,
-      title: "AutoBill",
-      description: "Free vehicle bill of sale generator for Canadians. Private by design, no account required.",
-      url: "https://autobill.ca",
-      tech: "React, Tailwind",
-      image: autobillImg,
+      title: "Quick Budget",
+      description: "Quick and easy budgeting tool that helps keep your spending in check.",
+      url: "https://quickbudget.xyz",
+      tech: "SvelteKit, TypeScript, Tailwind",
+      image: quickBudgetImg,
     },
     {
       id: 7,
-      title: "Status Monitor",
-      description: "A macOS menu bar app that tracks outages and status updates for 1,600+ SaaS services.",
-      url: "https://moollaza.github.io/status-monitor/",
-      github: "https://github.com/moollaza/status-monitor",
-      tech: "Swift, SwiftUI, macOS",
-      image: statusMonitorImg,
+      title: "Repo Remover",
+      description: "Quickly clean up your GitHub by archiving or deleting multiple repositories instantly.",
+      url: "https://reporemover.xyz",
+      github: "https://github.com/moollaza/repo-remover",
+      tech: "React, TypeScript, Tailwind, GitHub API",
+      image: repoRemoverImg,
+    },
+    {
+      id: 8,
+      title: "Uncovr",
+      description: "A simple game. Can you guess the hidden word?",
+      url: "https://playuncovr.com/",
+      tech: "SvelteKit, TypeScript, Tailwind",
+      image: uncovrImg,
     },
   ];
 
@@ -129,7 +138,7 @@
               <enhanced:img
                 src={project.image}
                 alt={project.title}
-                class="aspect-video w-full object-cover object-top"
+                class="aspect-video w-full border-b border-border object-cover object-top"
               />
             </a>
             <div class="p-6">

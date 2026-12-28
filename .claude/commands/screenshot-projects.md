@@ -16,7 +16,7 @@ Capture fresh screenshots of all project websites on the portfolio page.
    node scripts/screenshot-projects.mjs <slug1> <slug2>
    ```
 
-   Available slugs: repo-remover, quick-budget, how-many-rakats, personal-website, uncovr, autobill
+   Available slugs: repo-remover, quick-budget, how-many-rakats, personal-website, uncovr, autobill, nazar, choose-two
 
 2. Review the captured screenshots by checking the git diff for changed images.
 

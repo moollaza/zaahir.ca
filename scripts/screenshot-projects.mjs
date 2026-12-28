@@ -18,7 +18,7 @@ function parseProjects() {
 
   // Build varName -> slug mapping from import lines
   const varToSlug = new Map();
-  for (const m of source.matchAll(/import (\w+) from "\$lib\/assets\/images\/projects\/([\w-]+)\.png\?enhanced"/g)) {
+  for (const m of source.matchAll(/import (\w+) from "#lib\/assets\/images\/projects\/([\w-]+)\.png\?enhanced"/g)) {
     varToSlug.set(m[1], m[2]);
   }
 

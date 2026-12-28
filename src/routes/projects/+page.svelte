@@ -1,16 +1,17 @@
 <script lang="ts">
-  import { ExternalLink, Github } from "lucide-svelte";
+  import { ExternalLink } from "@lucide/svelte";
+  import Github from "#lib/components/GithubIcon.svelte";
   import { onMount } from "svelte";
-  import SEO from "$lib/components/SEO.svelte";
-  import type { ImageSource } from "$lib/types";
-  import repoRemoverImg from "$lib/assets/images/projects/repo-remover.png?enhanced";
-  import quickBudgetImg from "$lib/assets/images/projects/quick-budget.png?enhanced";
-  import howManyRakatsImg from "$lib/assets/images/projects/how-many-rakats.png?enhanced";
-  import uncovrImg from "$lib/assets/images/projects/uncovr.png?enhanced";
-  import personalWebsiteImg from "$lib/assets/images/projects/personal-website.png?enhanced";
-  import autobillImg from "$lib/assets/images/projects/autobill.png?enhanced";
-  import nazarImg from "$lib/assets/images/projects/nazar.png?enhanced";
-  import chooseTwoImg from "$lib/assets/images/projects/choose-two.png?enhanced";
+  import SEO from "#lib/components/SEO.svelte";
+  import type { ImageSource } from "#lib/types.ts";
+  import repoRemoverImg from "#lib/assets/images/projects/repo-remover.png?enhanced";
+  import quickBudgetImg from "#lib/assets/images/projects/quick-budget.png?enhanced";
+  import howManyRakatsImg from "#lib/assets/images/projects/how-many-rakats.png?enhanced";
+  import uncovrImg from "#lib/assets/images/projects/uncovr.png?enhanced";
+  import personalWebsiteImg from "#lib/assets/images/projects/personal-website.png?enhanced";
+  import autobillImg from "#lib/assets/images/projects/autobill.png?enhanced";
+  import nazarImg from "#lib/assets/images/projects/nazar.png?enhanced";
+  import chooseTwoImg from "#lib/assets/images/projects/choose-two.png?enhanced";
 
   function countProjectClick(projectTitle: string, linkType: "demo" | "github") {
     if (typeof window !== "undefined" && window.fathom) {
@@ -121,12 +122,11 @@
       <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
         {#each projects as project, index (project.id)}
           <div
-            class="group overflow-hidden rounded-lg border border-border bg-card transition-all duration-300 hover:scale-[1.02] hover:shadow-lg"
+            class={[
+              "group overflow-hidden rounded-lg border border-border bg-card transition-all duration-300 hover:scale-[1.02] hover:shadow-lg",
+              mounted ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0",
+            ]}
             style="transition-delay: {index * 100}ms;"
-            class:opacity-100={mounted}
-            class:translate-y-0={mounted}
-            class:opacity-0={!mounted}
-            class:translate-y-8={!mounted}
           >
             <a
               href={project.url}

@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { MapPin, Music, Film, Cpu } from "lucide-svelte";
+  import { MapPin, Music, Film, Cpu } from "@lucide/svelte";
   import { onMount } from "svelte";
-  import SEO from "$lib/components/SEO.svelte";
+  import SEO from "#lib/components/SEO.svelte";
 
   let mounted = $state(false);
 
@@ -42,11 +42,13 @@
           >
             When I'm not working, I enjoy creating privacy-focused tools and games (check out my <a
               href="/projects"
-              class="text-accent hover:text-accent-dark hover:underline">projects</a
-            >!), designing 3D printed items for my
-            <a href="http://thedelightfulprinter.etsy.com/" class="text-accent hover:text-accent-dark hover:underline"
-              >Etsy shop</a
-            >, or singing and playing guitar 🎸.
+              class="text-accent hover:text-accent-dark hover:underline"
+            >
+              projects
+            </a>!), designing 3D printed items for my
+            <a href="http://thedelightfulprinter.etsy.com/" class="text-accent hover:text-accent-dark hover:underline">
+              Etsy shop
+            </a>, or singing and playing guitar 🎸.
           </p>
         </div>
 

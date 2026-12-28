@@ -1,7 +1,8 @@
 <script lang="ts">
-  import { Mail, Github, AtSign } from "lucide-svelte";
+  import { Mail, AtSign } from "@lucide/svelte";
+  import Github from "#lib/components/GithubIcon.svelte";
   import { onMount } from "svelte";
-  import SEO from "$lib/components/SEO.svelte";
+  import SEO from "#lib/components/SEO.svelte";
 
   let mounted = $state(false);
 

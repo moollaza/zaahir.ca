@@ -12,12 +12,13 @@
   const siteName = "Zaahir Moolla";
 
   // Generate dynamic OG image URL if no custom image provided
-  const ogImage =
+  const ogImage = $derived(
     image ||
-    `https://zaahir.ca/og?${new URLSearchParams({
-      title,
-      description,
-    }).toString()}`;
+      `https://zaahir.ca/og?${new URLSearchParams({
+        title,
+        description,
+      }).toString()}`,
+  );
 </script>
 
 <svelte:head>

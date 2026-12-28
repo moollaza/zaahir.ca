@@ -1,12 +1,12 @@
 <script lang="ts">
   import { onMount } from "svelte";
-  import type { Photo } from "$lib/types";
-  import SEO from "$lib/components/SEO.svelte";
-  import PhotoModal from "$lib/components/PhotoModal.svelte";
-  import waterImg from "$lib/assets/images/photos/water.jpg?enhanced";
-  import bridgeImg from "$lib/assets/images/photos/bridge.jpg?enhanced";
-  import hairpinImg from "$lib/assets/images/photos/hairpin.jpg?enhanced";
-  import poolImg from "$lib/assets/images/photos/pool.jpg?enhanced";
+  import type { Photo } from "#lib/types.ts";
+  import SEO from "#lib/components/SEO.svelte";
+  import PhotoModal from "#lib/components/PhotoModal.svelte";
+  import waterImg from "#lib/assets/images/photos/water.jpg?enhanced";
+  import bridgeImg from "#lib/assets/images/photos/bridge.jpg?enhanced";
+  import hairpinImg from "#lib/assets/images/photos/hairpin.jpg?enhanced";
+  import poolImg from "#lib/assets/images/photos/pool.jpg?enhanced";
 
   function countPhotoClick(photoTitle: string) {
     if (typeof window !== "undefined" && window.fathom) {

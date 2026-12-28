@@ -11,6 +11,8 @@ export default defineConfig({
     command: "npm run build && npm run preview",
     port: 4173,
     reuseExistingServer: !process.env.CI,
+    // Build + preview in workerd takes ~60s on CI runners, past the 60s default.
+    timeout: 180_000,
   },
   testDir: "e2e",
   testMatch: "**/*.{test,spec}.{js,ts}",

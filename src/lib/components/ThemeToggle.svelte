@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { theme, getResolvedTheme } from "$lib/stores/theme";
-  import { Sun, Moon } from "lucide-svelte";
+  import { theme, getResolvedTheme } from "#lib/stores/theme.ts";
+  import { Sun, Moon } from "@lucide/svelte";
 
   let currentTheme = $derived($theme);
 

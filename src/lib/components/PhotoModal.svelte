@@ -1,13 +1,18 @@
 <script lang="ts">
-  import { X, ChevronLeft, ChevronRight } from "lucide-svelte";
+  import { X, ChevronLeft, ChevronRight } from "@lucide/svelte";
   import type { Photo } from "../types";
 
-  let { photo, onClose, onNext, onPrev } = $props<{
+  let {
+    photo,
+    onClose,
+    onNext,
+    onPrev,
+  }: {
     photo: Photo;
     onClose: () => void;
     onNext: () => void;
     onPrev: () => void;
-  }>();
+  } = $props();
 
   function handleBackdropClick(e: MouseEvent) {
     if (e.currentTarget === e.target) onClose();

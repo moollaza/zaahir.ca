@@ -7,6 +7,7 @@
   title="Page not found — Zaahir Moolla"
   description="The page you're looking for doesn't exist."
   url={`https://zaahir.ca${page.url.pathname}`}
+  noindex
 />
 
 <div class="flex min-h-[calc(100dvh-4rem)] flex-col items-center justify-center px-6 text-center">

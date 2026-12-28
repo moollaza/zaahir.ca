@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from "svelte";
-  import SEO from "$lib/components/SEO.svelte";
+  import SEO from "#lib/components/SEO.svelte";
 
   let mounted = $state(false);
 
@@ -29,9 +29,9 @@
         ? 'translate-y-0 opacity-100'
         : 'translate-y-8 opacity-0'}"
     >
-      Software engineer and maker of <a href="/projects" class="text-accent hover:text-accent-dark hover:underline"
-        >things</a
-      >&nbsp;🛠️
+      Software engineer and maker of <a href="/projects" class="text-accent hover:text-accent-dark hover:underline">
+        things
+      </a>&nbsp;🛠️
     </p>
 
     <div

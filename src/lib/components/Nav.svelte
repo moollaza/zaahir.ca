@@ -3,7 +3,7 @@
   import { onMount } from "svelte";
   import { quintOut } from "svelte/easing";
   import { Tween } from "svelte/motion";
-  import { Menu, X } from "lucide-svelte";
+  import { Menu, X } from "@lucide/svelte";
   import ThemeToggle from "./ThemeToggle.svelte";
 
   function countLogoClick() {
@@ -99,7 +99,7 @@
       <!-- Desktop Navigation -->
       <div class="relative hidden gap-8 md:flex" bind:this={navRef}>
         {#each navItems as item (item.href)}
-          {@const isActive = page.url.pathname === item.href}
+          {const isActive = $derived(page.url.pathname === item.href)}
           <a
             href={item.href}
             onclick={() => countNavClick(item.label)}
@@ -148,7 +148,7 @@
     <div class="mx-auto max-w-6xl px-6 py-4">
       <div class="flex flex-col gap-2">
         {#each navItems as item, index (item.href)}
-          {@const isActive = page.url.pathname === item.href}
+          {const isActive = $derived(page.url.pathname === item.href)}
           <a
             href={item.href}
             onclick={() => handleMobileNavClick(item.label)}

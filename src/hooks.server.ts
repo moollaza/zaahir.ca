@@ -1,6 +1,6 @@
 import { initCloudflareSentryHandle, sentryHandle, handleErrorWithSentry } from "@sentry/sveltekit";
-import { sequence } from "@sveltejs/kit/hooks";
-import type { Handle } from "@sveltejs/kit";
+
+import { sequence, type Handle } from "@sveltejs/kit/hooks";
 
 const noTransformHandle: Handle = async ({ event, resolve }) => {
   const response = await resolve(event);

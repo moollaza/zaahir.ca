@@ -90,8 +90,8 @@
     ? 'translate-y-0 opacity-100'
     : '-translate-y-full opacity-0'}"
 >
-  <div class="mx-auto max-w-6xl px-6 py-4">
-    <div class="flex items-center justify-between">
+  <div class="mx-auto flex h-16 max-w-6xl items-center px-6">
+    <div class="flex w-full items-center justify-between">
       <div class="text-lg font-bold text-accent">
         <a href="/" onclick={() => countLogoClick()}>ZM</a>
       </div>

@@ -50,7 +50,7 @@
       title: "How Many Rakats",
       description: "A simple reference guide for the five daily prayers in Islam.",
       url: "https://howmanyrakats.com",
-      tech: "SvelteKit, Svelte 5, TypeScript, Tailwind",
+      tech: "SvelteKit, TypeScript, Tailwind",
       image: howManyRakatsImg,
     },
     {
@@ -68,7 +68,7 @@
       description: "The website you are on right now, my little corner of the internet.",
       url: "https://zaahir.ca",
       github: "https://github.com/moollaza/zaahir.ca",
-      tech: "SvelteKit, Svelte 5, TypeScript, Tailwind",
+      tech: "SvelteKit, TypeScript, Tailwind",
       image: personalWebsiteImg,
     },
     {
@@ -76,7 +76,7 @@
       title: "Quick Budget",
       description: "Quick and easy budgeting tool that helps keep your spending in check.",
       url: "https://quickbudget.xyz",
-      tech: "SvelteKit, Svelte 5, TypeScript, Tailwind",
+      tech: "SvelteKit, TypeScript, Tailwind",
       image: quickBudgetImg,
     },
     {
@@ -93,7 +93,7 @@
       title: "Uncovr",
       description: "A simple game. Can you guess the hidden word?",
       url: "https://playuncovr.com/",
-      tech: "SvelteKit, Svelte 5, TypeScript, Tailwind",
+      tech: "SvelteKit, TypeScript, Tailwind",
       image: uncovrImg,
     },
   ];

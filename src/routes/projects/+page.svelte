@@ -34,7 +34,7 @@
       title: "AutoBill",
       description: "Free vehicle bill of sale generator for Canadians. Private by design, no account required.",
       url: "https://autobill.ca",
-      tech: "React, TypeScript, Tailwind, Cloudflare Workers",
+      tech: "React, TypeScript, Tailwind",
       image: autobillImg,
     },
     {
@@ -42,7 +42,7 @@
       title: "ChooseTwo",
       description: "A free game played on a board of dots, lines, and squares. Capture the most squares to win!",
       url: "https://playchoosetwo.com",
-      tech: "SvelteKit, Rust (WASM), Cloudflare Durable Objects, Supabase",
+      tech: "SvelteKit, TypeScript, Rust (WASM), Supabase",
       image: chooseTwoImg,
     },
     {
@@ -50,7 +50,7 @@
       title: "How Many Rakats",
       description: "A simple reference guide for the five daily prayers in Islam.",
       url: "https://howmanyrakats.com",
-      tech: "SvelteKit, Svelte 5, Tailwind, Cloudflare Workers",
+      tech: "SvelteKit, Svelte 5, TypeScript, Tailwind",
       image: howManyRakatsImg,
     },
     {
@@ -68,7 +68,7 @@
       description: "The website you are on right now, my little corner of the internet.",
       url: "https://zaahir.ca",
       github: "https://github.com/moollaza/zaahir.ca",
-      tech: "SvelteKit, Svelte 5, Tailwind, Cloudflare Workers",
+      tech: "SvelteKit, Svelte 5, TypeScript, Tailwind",
       image: personalWebsiteImg,
     },
     {
@@ -76,7 +76,7 @@
       title: "Quick Budget",
       description: "Quick and easy budgeting tool that helps keep your spending in check.",
       url: "https://quickbudget.xyz",
-      tech: "SvelteKit, Svelte 5, Tailwind, Cloudflare Workers",
+      tech: "SvelteKit, Svelte 5, TypeScript, Tailwind",
       image: quickBudgetImg,
     },
     {
@@ -93,7 +93,7 @@
       title: "Uncovr",
       description: "A simple game. Can you guess the hidden word?",
       url: "https://playuncovr.com/",
-      tech: "SvelteKit, Svelte 5, Tailwind, Cloudflare Workers",
+      tech: "SvelteKit, Svelte 5, TypeScript, Tailwind",
       image: uncovrImg,
     },
   ];

@@ -1,6 +1,8 @@
 import { ImageResponse } from "@vercel/og";
 import { error } from "@sveltejs/kit";
 import { html } from "satori-html";
+import { read } from "$app/server";
+import geistFont from "#lib/assets/fonts/Geist-Regular.ttf?url";
 import type { RequestHandler } from "./$types";
 
 export const GET: RequestHandler = async ({ url }) => {
@@ -70,9 +72,14 @@ export const GET: RequestHandler = async ({ url }) => {
       </div>
     `;
 
+    // @vercel/og loads its default font with `new URL(..., import.meta.url)`,
+    // which has no valid base once bundled into a Worker. Pass the font in.
+    const fontData = await read(geistFont).arrayBuffer();
+
     return new ImageResponse(markup, {
       width: 1200,
       height: 630,
+      fonts: [{ name: "Geist", data: fontData, weight: 400, style: "normal" }],
     });
   } catch (e: unknown) {
     const errorMessage = e instanceof Error ? e.message : "An unknown error occurred";

@@ -108,9 +108,9 @@
 
 <div class="px-6 py-20">
   <div class="mx-auto max-w-6xl">
-    <h2 class="group mb-16 cursor-default text-center text-4xl font-bold motion-safe:animate-rise md:text-5xl">
+    <h1 class="group mb-16 cursor-default text-center text-4xl font-bold motion-safe:animate-rise md:text-5xl">
       <span class="transition-colors duration-500 ease-out group-hover:text-accent"> Projects </span>
-    </h2>
+    </h1>
 
     <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
       {#each projects as project, index (project.id)}

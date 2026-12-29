@@ -83,7 +83,7 @@
 
 <SEO
   title="Photos - Zaahir Moolla"
-  description="Some photos I've taken while traveling!"
+  description="Travel photos by Zaahir Moolla, including the Faraglioni islets and Ponte Vecchio in Italy."
   url="https://zaahir.ca/photos"
 />
 
@@ -92,9 +92,9 @@
 <div class="px-6 py-20">
   <div class="mx-auto max-w-6xl">
     <div class="transition-all duration-600 {mounted ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}">
-      <h2 class="group mb-16 cursor-default text-center text-4xl font-bold md:text-5xl">
+      <h1 class="group mb-16 cursor-default text-center text-4xl font-bold md:text-5xl">
         <span class="transition-colors duration-500 ease-out group-hover:text-accent"> Photos </span>
-      </h2>
+      </h1>
 
       <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
         {#each photos as photo, index (photo.id)}

@@ -206,16 +206,16 @@ export async function assertNavigation(page: Page, route: RouteKey): Promise<voi
       await expect(page.getByRole("heading", { name: "Zaahir Moolla" }).first()).toBeVisible();
       break;
     case "about":
-      await expect(page.locator("h2").first()).toContainText("About Me");
+      await expect(page.locator("h1").first()).toContainText("About Me");
       break;
     case "projects":
-      await expect(page.locator("h2").first()).toContainText("Projects");
+      await expect(page.locator("h1").first()).toContainText("Projects");
       break;
     case "contact":
-      await expect(page.locator("h2").first()).toContainText("Get in touch");
+      await expect(page.locator("h1").first()).toContainText("Get in touch");
       break;
     case "photos":
-      await expect(page.locator("h2").first()).toContainText("Photos");
+      await expect(page.locator("h1").first()).toContainText("Photos");
       break;
   }
 }

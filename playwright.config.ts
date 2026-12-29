@@ -30,6 +30,9 @@ export default defineConfig({
     baseURL: "http://localhost:4173",
     trace: "on-first-retry",
     screenshot: "only-on-failure",
+    // Entrance and scroll-reveal animations are skipped, so screenshots
+    // show every element in its final state.
+    reducedMotion: "reduce",
   },
   expect: {
     // Configure screenshot comparison

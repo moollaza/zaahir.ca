@@ -1,7 +1,7 @@
 <script lang="ts">
+  import { reveal } from "#lib/attachments/reveal.ts";
   import { ExternalLink } from "@lucide/svelte";
   import Github from "#lib/components/GithubIcon.svelte";
-  import { onMount } from "svelte";
   import SEO from "#lib/components/SEO.svelte";
   import type { ImageSource } from "#lib/types.ts";
   import repoRemoverImg from "#lib/assets/images/projects/repo-remover.png?enhanced";
@@ -98,12 +98,6 @@
       image: uncovrImg,
     },
   ];
-
-  let mounted = $state(false);
-
-  onMount(() => {
-    mounted = true;
-  });
 </script>
 
 <SEO
@@ -114,71 +108,68 @@
 
 <div class="px-6 py-20">
   <div class="mx-auto max-w-6xl">
-    <div class="transition-all duration-600 {mounted ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}">
-      <h1 class="group mb-16 cursor-default text-center text-4xl font-bold md:text-5xl">
-        <span class="transition-colors duration-500 ease-out group-hover:text-accent"> Projects </span>
-      </h1>
+    <h1 class="group mb-16 cursor-default text-center text-4xl font-bold motion-safe:animate-rise md:text-5xl">
+      <span class="transition-colors duration-500 ease-out group-hover:text-accent"> Projects </span>
+    </h1>
 
-      <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
-        {#each projects as project, index (project.id)}
-          <div
-            class={[
-              "group overflow-hidden rounded-lg border border-border bg-card transition-all duration-300 hover:scale-[1.02] hover:shadow-lg",
-              mounted ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0",
-            ]}
-            style="transition-delay: {index * 100}ms;"
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
+      {#each projects as project, index (project.id)}
+        <div
+          class="group overflow-hidden rounded-lg border border-border bg-card transition-all duration-300 hover:scale-[1.02] hover:shadow-lg motion-safe:animate-rise"
+          style="animation-delay: {150 + index * 80}ms;"
+          {@attach reveal}
+        >
+          <a
+            href={project.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick={() => countProjectClick(project.title, "demo")}
+            aria-label="View {project.title} project"
           >
-            <a
-              href={project.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              onclick={() => countProjectClick(project.title, "demo")}
-              aria-label="View {project.title} project"
-            >
-              <enhanced:img
-                src={project.image}
-                alt={project.title}
-                class="aspect-video w-full border-b border-border object-cover object-top"
-              />
-            </a>
-            <div class="p-6">
-              <div class="mb-3 flex items-start justify-between">
-                <h3 class="text-xl font-bold">{project.title}</h3>
-                <div class="flex gap-2">
+            <enhanced:img
+              src={project.image}
+              alt={project.title}
+              class="aspect-video w-full border-b border-border object-cover object-top"
+              loading={index < 2 ? "eager" : "lazy"}
+            />
+          </a>
+          <div class="p-6">
+            <div class="mb-3 flex items-start justify-between">
+              <h3 class="text-xl font-bold">{project.title}</h3>
+              <div class="flex gap-2">
+                <a
+                  href={project.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onclick={() => countProjectClick(project.title, "demo")}
+                  aria-label="View {project.title} demo"
+                  class="flex h-6 w-6 items-center justify-center rounded-full bg-accent/20 text-accent transition-all duration-300 hover:scale-110 hover:bg-accent hover:text-white"
+                >
+                  <ExternalLink class="h-3 w-3" />
+                </a>
+                {#if project.github}
                   <a
-                    href={project.url}
+                    href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    onclick={() => countProjectClick(project.title, "demo")}
-                    aria-label="View {project.title} demo"
+                    onclick={() => countProjectClick(project.title, "github")}
+                    aria-label="View {project.title} source code on GitHub"
                     class="flex h-6 w-6 items-center justify-center rounded-full bg-accent/20 text-accent transition-all duration-300 hover:scale-110 hover:bg-accent hover:text-white"
                   >
-                    <ExternalLink class="h-3 w-3" />
+                    <Github class="h-3 w-3" />
                   </a>
-                  {#if project.github}
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onclick={() => countProjectClick(project.title, "github")}
-                      aria-label="View {project.title} source code on GitHub"
-                      class="flex h-6 w-6 items-center justify-center rounded-full bg-accent/20 text-accent transition-all duration-300 hover:scale-110 hover:bg-accent hover:text-white"
-                    >
-                      <Github class="h-3 w-3" />
-                    </a>
-                  {/if}
-                </div>
-              </div>
-              <p class="mb-4 leading-relaxed text-muted-foreground">
-                {project.description}
-              </p>
-              <div class="text-sm font-medium text-muted-foreground">
-                {project.tech}
+                {/if}
               </div>
             </div>
+            <p class="mb-4 leading-relaxed text-muted-foreground">
+              {project.description}
+            </p>
+            <div class="text-sm font-medium text-muted-foreground">
+              {project.tech}
+            </div>
           </div>
-        {/each}
-      </div>
+        </div>
+      {/each}
     </div>
   </div>
 </div>

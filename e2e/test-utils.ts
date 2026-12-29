@@ -54,6 +54,11 @@ async function waitForPageReady(page: Page, route: RouteKey): Promise<void> {
       break;
   }
 
+  // Load lazy images now, so full-page screenshots include them.
+  await page.evaluate(() =>
+    document.querySelectorAll<HTMLImageElement>('img[loading="lazy"]').forEach((img) => (img.loading = "eager")),
+  );
+
   // Wait for any images to load (important for visual tests)
   await page
     .waitForFunction(
@@ -61,6 +66,7 @@ async function waitForPageReady(page: Page, route: RouteKey): Promise<void> {
         const images = Array.from(document.querySelectorAll("img"));
         return images.every((img) => img.complete || img.naturalWidth > 0);
       },
+      undefined,
       { timeout: 5000 },
     )
     .catch(() => {
@@ -70,7 +76,7 @@ async function waitForPageReady(page: Page, route: RouteKey): Promise<void> {
 
   // Wait for fonts to load
   await page
-    .waitForFunction(() => document.fonts.ready, { timeout: 3000 })
+    .waitForFunction(() => document.fonts.ready, undefined, { timeout: 3000 })
     .catch(() => {
       console.warn("Fonts may not have loaded completely");
     });

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { reveal } from "#lib/attachments/reveal.ts";
   import { ExternalLink } from "@lucide/svelte";
   import Github from "#lib/components/GithubIcon.svelte";
   import SEO from "#lib/components/SEO.svelte";
@@ -116,6 +117,7 @@
         <div
           class="group overflow-hidden rounded-lg border border-border bg-card transition-all duration-300 hover:scale-[1.02] hover:shadow-lg motion-safe:animate-rise"
           style="animation-delay: {150 + index * 80}ms;"
+          {@attach reveal}
         >
           <a
             href={project.url}
@@ -128,6 +130,7 @@
               src={project.image}
               alt={project.title}
               class="aspect-video w-full border-b border-border object-cover object-top"
+              loading={index < 2 ? "eager" : "lazy"}
             />
           </a>
           <div class="p-6">

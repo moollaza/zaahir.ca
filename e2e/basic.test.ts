@@ -137,3 +137,22 @@ test.describe("Open Graph image", () => {
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1200, 630]);
   });
 });
+
+test.describe("Projects scroll reveal", () => {
+  test("cards below the fold appear as they scroll into view", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "no-preference" });
+    await page.setViewportSize({ width: 390, height: 800 });
+    await page.goto("/projects");
+    const lastCard = page.locator(".grid > div").last();
+    await expect(lastCard).toHaveCSS("opacity", "0");
+
+    await lastCard.scrollIntoViewIfNeeded();
+    await expect(lastCard).toHaveCSS("opacity", "1");
+  });
+
+  test("cards are all visible with reduced motion", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 800 });
+    await page.goto("/projects");
+    await expect(page.locator(".grid > div").last()).toHaveCSS("opacity", "1");
+  });
+});

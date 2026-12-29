@@ -30,7 +30,7 @@
         url: "https://zaahir.ca/",
         jobTitle: "Frontend Developer",
         worksFor: { "@type": "Organization", name: "DuckDuckGo", url: "https://duckduckgo.com" },
-        sameAs: ["https://github.com/moollaza", "https://bsky.app/profile/zmoolla.bsky.social"],
+        sameAs: ["https://github.com/moollaza", "https://bsky.app/profile/zaahir.ca"],
       },
     ],
   }}

@@ -28,8 +28,8 @@
     {
       icon: AtSign,
       label: "Bluesky",
-      value: "@zmoolla",
-      href: "https://bsky.app/profile/zmoolla.bsky.social",
+      value: "@zaahir.ca",
+      href: "https://bsky.app/profile/zaahir.ca",
       description: "Follow me on Bluesky",
     },
   ];

@@ -12,7 +12,28 @@
 <SEO
   title="Zaahir Moolla - Personal Website | Frontend Developer"
   description="Hey! I'm Zaahir, a frontend developer at DuckDuckGo who enjoys building things. Check out my projects and say hi!"
-  url="https://zaahir.ca"
+  url="https://zaahir.ca/"
+  jsonLd={{
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://zaahir.ca/#website",
+        url: "https://zaahir.ca/",
+        name: "Zaahir Moolla",
+        author: { "@id": "https://zaahir.ca/#person" },
+      },
+      {
+        "@type": "Person",
+        "@id": "https://zaahir.ca/#person",
+        name: "Zaahir Moolla",
+        url: "https://zaahir.ca/",
+        jobTitle: "Frontend Developer",
+        worksFor: { "@type": "Organization", name: "DuckDuckGo", url: "https://duckduckgo.com" },
+        sameAs: ["https://github.com/moollaza", "https://bsky.app/profile/zmoolla.bsky.social"],
+      },
+    ],
+  }}
 />
 
 <div class="relative flex min-h-[calc(100dvh-4rem)] items-center justify-center overflow-hidden px-6">

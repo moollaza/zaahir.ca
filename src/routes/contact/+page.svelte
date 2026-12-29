@@ -44,9 +44,9 @@
 <div class="flex min-h-[calc(100dvh-4rem)] items-center justify-center px-6 py-20">
   <div class="mx-auto max-w-2xl text-center">
     <div class="transition-all duration-600 {mounted ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}">
-      <h2 class="group mb-8 cursor-default text-4xl font-bold md:text-5xl">
+      <h1 class="group mb-8 cursor-default text-4xl font-bold md:text-5xl">
         <span class="transition-colors duration-500 ease-out group-hover:text-accent">Get in touch</span>
-      </h2>
+      </h1>
       <p class="mb-12 text-lg leading-relaxed text-muted-foreground">Send me an email, or find me online.</p>
 
       <div class="mx-auto grid max-w-lg grid-cols-1 gap-4 md:grid-cols-3">
